@@ -1,0 +1,23 @@
+@font-face {
+  font-family: 'OpenSans';
+  src: url('/assets/OpenSans/OpenSans-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenSans';
+  src: url('/assets/OpenSans/OpenSans-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+#root {
+  font-family:'OpenSans';
+  max-width: 1280px;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
